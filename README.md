@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://qingcast-updates.zhupeiliang.chatgpt.site/qingcast.png" alt="轻投" width="76" height="76">
+  <img src="./launcher.png" alt="轻投" width="76" height="76">
 </p>
 
 <h1 align="center">轻投 · Mac 和 Windows 版</h1>
@@ -31,6 +31,6 @@
 
 ## 其他附件
 
-`stable-v1.json` 和分平台的 `.index.json` 供应用自动校验更新。GitHub 生成的 `Source code` 压缩包仅包含公开说明文件。手动安装时，请选择上表中对应系统的安装包。
+`stable-v1.json` 和分平台的 `.index.json` 供应用自动校验更新。GitHub 生成的 `Source code` 压缩包仅包含公开说明和图标。手动安装时，请选择上表中对应系统的安装包。
 
 应用会验证更新清单的数字签名、文件大小和 SHA-256。手动下载后，可将安装包的 SHA-256 与发布页列出的校验值比对。
